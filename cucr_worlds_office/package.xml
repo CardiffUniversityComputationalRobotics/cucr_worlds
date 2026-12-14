@@ -6,6 +6,7 @@
   <description>The cucr_worlds_office package</description>
   <maintainer email="silvas1@cardiff.ac.uk">Steven Alexander Silva Mendoza</maintainer>
   <license>MIT License</license>
+  <license file="LICENSE.Apache-2.0">Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 

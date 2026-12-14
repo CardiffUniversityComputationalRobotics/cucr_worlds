@@ -1165,7 +1165,7 @@
       </include>
     </model>
 
-    <!-- Actor poses are driven by pedsim_gz_plugin when that stack is used;
-         see social_nav_sims for the world variant that loads it. -->
+    <!-- Actor poses are driven by pedsim_gz_plugin when that stack is used.
+         See social_nav_sims for the world variant that loads it. -->
   </world>
 </sdf>

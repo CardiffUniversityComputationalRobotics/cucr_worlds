@@ -1,0 +1,14 @@
+cucr_worlds_small_warehouse: third-party content
+================================================
+
+The files written for this package are under the MIT licence in LICENSE.
+The package also redistributes the following third-party content, which
+keeps its own licence.
+
+AWS RoboMaker Small Warehouse World
+  Source:    https://github.com/aws-robotics/aws-robomaker-small-warehouse-world
+  Copyright: Amazon.com, Inc. or its affiliates.
+  Licence:   MIT No Attribution (MIT-0), https://github.com/aws/mit-0
+  Files:     the 14 models in models/ (aws_robomaker_warehouse_*) and the world
+             they form, packaged here as worlds/small_warehouse.world and
+             worlds/no_roof_small_warehouse.world.

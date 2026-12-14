@@ -1,0 +1,13 @@
+cucr_worlds_bookstore: third-party content
+==========================================
+
+The files written for this package are under the MIT licence in LICENSE.
+The package also redistributes the following third-party content, which
+keeps its own licence.
+
+AWS RoboMaker Bookstore World
+  Source:    https://github.com/aws-robotics/aws-robomaker-bookstore-world
+  Copyright: 2019 Amazon.com, Inc. or its affiliates.
+  Licence:   MIT No Attribution (MIT-0), https://github.com/aws/mit-0
+  Files:     the 34 models in models/ (aws_robomaker_retail_*) and the world
+             they form, packaged here as worlds/bookstore.world.

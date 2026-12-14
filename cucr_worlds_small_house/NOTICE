@@ -1,0 +1,13 @@
+cucr_worlds_small_house: third-party content
+============================================
+
+The files written for this package are under the MIT licence in LICENSE.
+The package also redistributes the following third-party content, which
+keeps its own licence.
+
+AWS RoboMaker Small House World
+  Source:    https://github.com/aws-robotics/aws-robomaker-small-house-world
+  Copyright: 2019 Amazon.com, Inc. or its affiliates.
+  Licence:   MIT No Attribution (MIT-0), https://github.com/aws/mit-0
+  Files:     the 68 models in models/ (aws_robomaker_residential_*) and the world
+             they form, packaged here as worlds/small_house.world.
